@@ -1,8 +1,27 @@
-# React + Vite
+# HM Management — NGO Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A management system for an NGO, built with React — dashboards, records, and charts to keep the organisation's work organised in one place.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React** + **React Router**
+- **Chart.js** + **react-chartjs-2** for dashboards and charts
+- **react-icons**
+
+## Features
+
+- Dashboard with charts and statistics
+- Record management views
+- Responsive admin-style layout
+
+## Getting Started
+
+```bash
+npm install
+npm start
+```
+
+## Author
+
+**Muhammad Hassan** — Frontend Developer (React.js, Next.js, TypeScript)
+📍 Riyadh, Saudi Arabia · [Portfolio](https://portfolio-nextjs-iota-dusky.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hassan-merndev/)
